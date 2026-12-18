@@ -42,7 +42,7 @@ namespace Kujundid_2
                 Console.WriteLine("Ring");
                 Console.Write("Sisesta ringi raadius (r): ");
 
-                double r = Console.ReadLine());
+                double r = Convert.ToDouble(Console.ReadLine());
 
                 //ei osand teha
 
@@ -61,8 +61,8 @@ namespace Kujundid_2
                 Console.Write("Sisesta kõrgus (b)");
 
 
-                double laius = Console.ReadLine());
-                double kõrgus = Console.ReadLine());
+                double laius = Convert.ToDouble(Console.ReadLine());
+                double kõrgus = Convert.ToDouble(Console.ReadLine());
 
                 for (int i = 0; i < kõrgus; i++)
                 {
@@ -83,7 +83,7 @@ namespace Kujundid_2
             {
                 Console.WriteLine("Romb");
                 Console.Write("Sisesta rombi külg:");
-                double külg = Console.ReadLine());
+                double külg = Convert.ToDouble(Console.ReadLine());
                 Console.WriteLine("------------------------------------");
                 Console.WriteLine("\n\n");
                 int i, j, r;
@@ -124,9 +124,9 @@ namespace Kujundid_2
                         Console.Write("Sisesat laius: ");
                         Console.Write("Sisesta kõrgus: ");
 
-                        double pikkus = Console.ReadLine());
-                        double laius = Console.ReadLine());
-                        double kõrgus = Console.ReadLine());
+                        double pikkus = Convert.ToDouble(Console.ReadLine());
+                        double laius = Convert.ToDouble(Console.ReadLine());
+                        double kõrgus = Convert.ToDouble(Console.ReadLine());
 
                         double ruumala = pikkus * laius * kõrgus;
                         double täispindala = 2 * (pikkus * laius + pikkus * kõrgus + laius * kõrgus);
